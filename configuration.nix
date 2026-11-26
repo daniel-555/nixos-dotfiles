@@ -86,14 +86,7 @@
     };
   };
 
-  hardware.bluetooth = {
-    enable = true;
-    settings = {
-      General = {
-        ControllerMode = "bredr";
-      };
-    };
-  };
+  hardware.bluetooth.enable = true;
 
   programs.hyprland = {
     enable = true;
