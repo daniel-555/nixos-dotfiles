@@ -63,12 +63,14 @@
 
   users = {
     defaultUserShell = pkgs.zsh;
+    extraGroups.plugdev = { };
     users.daniel = {
       isNormalUser = true;
       description = "daniel";
       extraGroups = [
         "docker"
         "dialout"
+        "plugdev"
         "libvirtd"
         "networkmanager"
         "wheel"
@@ -133,6 +135,7 @@
     libgcc
     gnumake
     cmake
+    clang
 
     waybar
     hyprpaper
