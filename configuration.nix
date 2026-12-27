@@ -157,5 +157,5 @@
   programs.ssh.startAgent = true;
   programs.ssh.agentTimeout = "1h";
 
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 }

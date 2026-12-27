@@ -2,9 +2,9 @@
   description = "A very basic flake";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
-    stylix.url = "github:danth/stylix/release-26.05";
-    nixvim.url = "github:nix-community/nixvim/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
+    stylix.url = "github:danth/stylix/release-26.11";
+    nixvim.url = "github:nix-community/nixvim/nixos-26.11";
 
     nixos-hardware = {
       url = "github:nixos/nixos-hardware";
@@ -12,7 +12,7 @@
     };
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

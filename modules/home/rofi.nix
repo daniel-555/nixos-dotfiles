@@ -4,7 +4,7 @@
     rofi = {
       enable = true;
       package = pkgs.rofi;
-      extraConfig = {
+      settings = {
         modi = "drun";
         show-icons = true;
         icon-theme = "Papirus";
