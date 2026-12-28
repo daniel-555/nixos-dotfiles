@@ -157,8 +157,15 @@
     };
   };
 
-  programs.ssh.startAgent = true;
-  programs.ssh.agentTimeout = "1h";
+  programs.ssh = {
+    startAgent = true;
+    agentTimeout = "6h";
+
+    hosts."*" = {
+      order = 100;
+      AddKeysToAgent = true;
+    };
+  };
 
   system.stateVersion = "26.11";
 }
