@@ -14,6 +14,9 @@
     inputs.stylix.nixosModules.stylix
   ];
 
+  # Workaround for throttled.service requiring upower
+  services.upower.enable = true;
+
   boot = {
     loader = {
       systemd-boot.enable = true;
