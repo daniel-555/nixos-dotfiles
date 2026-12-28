@@ -39,12 +39,12 @@
     image =
       let
         bg = {
-          "home" = ../../wallpapers/Rainnight.jpg;
-          "work" = ../../wallpapers/retrowave-sunset.jpg;
-          "laptop" = ../../wallpapers/abstract-sphere.png;
+          home = ../../wallpapers/Rainnight.jpg;
+          work = ../../wallpapers/retrowave-sunset.jpg;
+          laptop = ../../wallpapers/abstract-sphere.png;
+          default = ../../wallpapers/Rainnight.jpg;
         };
-        default = ../../wallpapers/Rainnight.jpg;
       in
-      bg.${host} or default;
+      bg.${host} or bg.default;
   };
 }
