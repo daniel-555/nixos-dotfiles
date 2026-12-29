@@ -177,7 +177,10 @@
           ts_ls.enable = true;
           html.enable = true;
           cssls.enable = true;
-          clangd.enable = true;
+          clangd = {
+            enable = true;
+            packageFallback = true;
+          };
           cmake.enable = true;
           emmet_language_server.enable = true;
           jdtls.enable = true;
